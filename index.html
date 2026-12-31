@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080708">
+  <title>For Lidia ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas id="stars"></canvas>
+
+  <button id="musicBtn" class="music-btn">♫ <span>Play music</span></button>
+
+  <main>
+    <section class="screen active" id="intro">
+      <div class="content">
+        <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+        <div class="star">✧</div>
+        <h1>Hey, Lidia.</h1>
+        <p class="subtitle">Before this year becomes a memory...</p>
+        <button class="main-btn" data-next="story">Take a little look <span>♡</span></button>
+        <p class="bottom-note">Made with a little thought and lots of memories.</p>
+      </div>
+    </section>
+
+    <section class="screen" id="story">
+      <div class="content wide">
+        <p class="eyebrow">A FEW LITTLE MEMORIES</p>
+        <h1>Funny how things happen.</h1>
+
+        <div class="story-card">
+          <article class="chapter">
+            <span>01 — THE BEGINNING</span>
+            <h2>We barely talked.</h2>
+            <p>At first, we were just two people who didn't really know each other. Nothing special, nothing planned. Just another ordinary beginning.</p>
+          </article>
+
+          <div class="divider">✧</div>
+
+          <article class="chapter">
+            <span>02 — THAT TRIP</span>
+            <h2>Then everything changed.</h2>
+            <p>That trip with everyone somehow brought us closer. We started talking, laughing and slowly becoming part of each other's everyday life.</p>
+          </article>
+
+          <div class="divider">✧</div>
+
+          <article class="chapter">
+            <span>03 — THE LITTLE THINGS</span>
+            <h2>My favourite kind of chaos.</h2>
+            <p>Random conversations, silly moments and those little things that probably seemed ordinary at the time. Somehow, they became some of my favourite memories.</p>
+          </article>
+        </div>
+
+        <button class="main-btn" data-next="letter">One last thing <span>♡</span></button>
+      </div>
+    </section>
+
+    <section class="screen" id="letter">
+      <div class="content wide">
+        <p class="eyebrow">A NOTE FOR YOU</p>
+        <div class="letter-card">
+          <div class="letter-heart">♡</div>
+          <h1>Dear Lidia,</h1>
+
+          <p>
+            I don't think you realise how much happiness you brought into my year.
+            It's funny because we only started properly talking a few months ago,
+            but somehow you became such a memorable part of it.
+          </p>
+
+          <p>
+            I'll always be glad that we went from barely talking to sharing so
+            many random conversations. Some people enter your life unexpectedly
+            and make ordinary days feel a little less ordinary. You were one of them.
+          </p>
+
+          <p>
+            And hey, don't let the past take away the happiness you deserve.
+            You don't have to keep holding on to things that only make you feel
+            unhappy. Give yourself the chance to enjoy life again, appreciate
+            the people who genuinely care, and never forget your own worth.
+          </p>
+
+          <p>
+            Whenever life feels heavy, you can talk, rant or let your feelings
+            out. You don't have to pretend everything is okay. I'll always try
+            to listen without judging you.
+          </p>
+
+          <p>
+            I hope the new year brings you peaceful days, genuine smiles,
+            beautiful memories and everything you've been quietly wishing for.
+          </p>
+
+          <div class="divider">✧</div>
+
+          <p class="special">
+            And if there's one thing I hope you remember...
+            <br><br>
+            Even if time changes things and life takes us in different
+            directions, I'll still be grateful that our paths crossed.
+          </p>
+
+          <p class="love-line">I love youuu ♡</p>
+          <p class="signature">— Someone who is glad he met you.</p>
+        </div>
+
+        <button class="main-btn" data-next="ending">A final little surprise</button>
+      </div>
+    </section>
+
+    <section class="screen" id="ending">
+      <div class="content">
+        <div class="moon">☾</div>
+        <p class="eyebrow">A NEW CHAPTER BEGINS</p>
+        <h1 class="ending-title">Happy New Year,<br>Lidia.</h1>
+        <p class="ending-message">
+          Here's to new memories, unexpected happiness
+          and a year that treats you kindly.
+        </p>
+        <p class="final-quote">
+          "Some memories don't need a reason to make you smile."
+        </p>
+        <p class="year">2027 ♡</p>
+        <button class="main-btn" id="replayBtn">Read it again</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
